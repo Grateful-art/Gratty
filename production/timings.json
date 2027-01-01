@@ -1,0 +1,15 @@
+{
+  "project": "KIVO Video 3",
+  "master_audio": "Dix heures dix-sept. (1).mp3",
+  "master_duration_seconds": 1106.573061,
+  "fps_target": 30,
+  "timebase": "seconds_from_master_audio_start",
+  "status": "template_only_not_yet_phrase_aligned",
+  "shots": [],
+  "rules": [
+    "Do not alter the master narration.",
+    "Only add shot boundaries after checking the actual audio phrase.",
+    "Every shot must reference a transcript phrase or a clearly identified non-dialogue pause.",
+    "Never fill timing gaps with guessed timestamps."
+  ]
+}
